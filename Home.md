@@ -1,1 +1,1 @@
-<img> https://github.com/tonasodji/eclair_demo/releases/download/v0.1/badge.svg
+![img](https://github.com/tonasodji/eclair_demo/releases/download/v0.1/badge.svg)
